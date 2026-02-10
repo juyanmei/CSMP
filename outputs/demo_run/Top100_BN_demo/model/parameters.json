@@ -1,0 +1,36 @@
+{
+  "model_parameters": {
+    "target": "Top100_BN_demo",
+    "batch_size": 16,
+    "epochs": 10,
+    "n_folds": 3,
+    "patience": 3,
+    "learning_rate": 0.0005,
+    "weight_decay": 1e-06,
+    "model_type": "bn_enhanced",
+    "bn_momentum": 0.5,
+    "bn_eps": 1e-08,
+    "dropout": 0.1,
+    "hidden_dim": 128
+  },
+  "filtering_parameters": {
+    "min_abundance": 0.0001,
+    "min_prevalence": 0.1,
+    "top_species": 100,
+    "sort_feature": "abundance",
+    "filtering_method": "enhanced",
+    "use_mask": true
+  },
+  "input_paths": {
+    "profile": "Desktop/work/github/CSMP/demo_data/train_profile_filter.csv",
+    "metadata": "Desktop/work/github/CSMP/demo_data/train_metadata_filter.csv"
+  },
+  "output_paths": {
+    "model_dir": "Desktop/work/github/CSMP/outputs/demo_run/Top100_BN_demo/model"
+  },
+  "results": {
+    "train_auc_mean": 0.9722222222222222,
+    "val_auc_mean": 0.662037037037037
+  },
+  "timestamp": "2026-02-10 17:29:11"
+}
